@@ -48,7 +48,8 @@
       "minimatch": "^11.0.8",
       "source-map-js": "^1.2.2",
       "micromatch>picomatch": "^2.3.2",
-      "babel-plugin-styled-components>picomatch": "^2.3.2"
+      "babel-plugin-styled-components>picomatch": "^2.3.2",
+      "zod": "^4.6.6"
     }
   }
 }
