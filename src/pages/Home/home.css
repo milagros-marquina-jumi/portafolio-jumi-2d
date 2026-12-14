@@ -103,6 +103,21 @@
     font-size: 1.5em;
 }
 
+.link-version-3d {
+    display: inline-block;
+    margin-top: 1.6em;
+    color: var(--primary-color);
+    font-size: 0.95em;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    border-bottom: 1px solid currentColor;
+}
+
+.link-version-3d:hover,
+.link-version-3d:focus-visible {
+    opacity: 0.8;
+}
+
 .container-bot {
     display: flex;
     align-items: flex-end;

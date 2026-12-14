@@ -1,7 +1,7 @@
 {
     "about-me-page": {
         "title": "Sobre mí",
-        "description": "Software Architect y Full-Stack Engineer con más de 6 años diseñando y construyendo plataformas enterprise desde cero en banca, salud, telecomunicaciones y tecnología. Lidero decisiones de arquitectura de punta a punta —frontend, backend, cloud, seguridad e IA generativa— con foco en escalabilidad, mantenibilidad y experiencia de usuario. Bachiller en Ingeniería de Sistemas por la Universidad Nacional Mayor de San Marcos.",
+        "description": "Software Architect y Full-Stack Engineer con más de 7 años construyendo plataformas enterprise desde cero en banca, salud, telecomunicaciones y tecnología. Lidero la arquitectura de punta a punta —frontend, backend, cloud, seguridad e IA generativa— con foco en escalabilidad, resiliencia y experiencia de usuario. Bachiller en Ingeniería de Sistemas por la UNMSM.",
         "my-skills": "Mis habilidades",
         "see-projects": "Ver proyectos",
         "download-cv": "Descargar CV"
@@ -9,7 +9,8 @@
     "home-page": {
         "title": "Hola soy",
         "description": "Diseño y construyo plataformas enterprise de punta a punta: microfrontends con Angular y React, microservicios con Java y Node.js, arquitectura hexagonal y event-driven, e IA generativa aplicada con RAG y agentes.",
-        "btn-see-more": "Ver más"
+        "btn-see-more": "Ver más",
+        "version-3d": "Explora mi rincón en 3D"
     },
     "projects-page": {
         "title": "Proyectos",

@@ -1,7 +1,7 @@
 {
     "about-me-page": {
         "title": "About me",
-        "description": "Software Architect and Full-Stack Engineer with over 6 years designing and building enterprise platforms from scratch in banking, healthcare, telecommunications and technology. I lead end-to-end architecture decisions —frontend, backend, cloud, security and generative AI— focused on scalability, maintainability and user experience. Systems Engineering degree from Universidad Nacional Mayor de San Marcos.",
+        "description": "Software Architect and Full-Stack Engineer with 7+ years building enterprise platforms from scratch in banking, healthcare, telecommunications and technology. I lead architecture end to end —frontend, backend, cloud, security and generative AI— focused on scalability, resilience and user experience. Systems Engineering degree from UNMSM.",
         "my-skills": "My skills",
         "see-projects": "See Projects",
         "download-cv": "Download CV"
@@ -9,7 +9,8 @@
     "home-page": {
         "title": "Hi, I'm",
         "description": "I design and build enterprise platforms end to end: microfrontends with Angular and React, microservices with Java and Node.js, hexagonal and event-driven architecture, and applied generative AI with RAG and agents.",
-        "btn-see-more": "See more"
+        "btn-see-more": "See more",
+        "version-3d": "Explore my 3D room"
     },
     "projects-page": {
         "title": "Projects",
