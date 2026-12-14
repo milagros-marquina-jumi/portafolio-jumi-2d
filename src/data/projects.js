@@ -22,6 +22,7 @@ let projects = [
         link: '',
         app_store: 'https://restauranteesponjamovil.com',
         github_link: 'https://github.com/milagros-marquina-jumi/RestauranteEsponja.com',
+        enlaces_activos: false,
     },
 
     {
@@ -61,6 +62,7 @@ let projects = [
         link: 'https://proyectocomfeco.com',
         app_store: '',
         github_link: 'https://github.com/milagros-marquina-jumi/ProyectoComfeco.com',
+        enlaces_activos: false,
     },
     {
         id: 'socialmedia-web',
@@ -73,6 +75,7 @@ let projects = [
         link: 'https://redsocialspace.com',
         app_store: '',
         github_link: 'https://github.com/milagros-marquina-jumi/RedSocialSpace.com',
+        enlaces_activos: false,
     },
     {
         id: 'kitvskat-web',
@@ -85,6 +88,7 @@ let projects = [
         link: 'https://kitvskateducacion.com',
         app_store: '',
         github_link: 'https://github.com/milagros-marquina-jumi/KitvsKatEducacion.com',
+        enlaces_activos: false,
     },
     /*     {
            id: 'newsapp-movil',
