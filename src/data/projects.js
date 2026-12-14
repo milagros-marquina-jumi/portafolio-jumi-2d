@@ -35,6 +35,7 @@ let projects = [
         link: 'https://subastasonline.com',
         app_store: '',
         github_link: 'https://github.com/milagros-marquina-jumi/SubastaOnline.com',
+        enlaces_activos: false,
     },
     {
         id: 'restaurante-web',
@@ -47,6 +48,7 @@ let projects = [
         link: 'https://restaurantepikayaweb.com',
         app_store: '',
         github_link: 'https://github.com/milagros-marquina-jumi/RestaurantePikaya.com',
+        enlaces_activos: false,
     },
     {
         id: 'comfeco-web',
