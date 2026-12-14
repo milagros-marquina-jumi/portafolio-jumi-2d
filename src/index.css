@@ -280,6 +280,11 @@ header nav ol li {
   margin-bottom: 1.5em;
 }
 
+.btn-details--inactivo {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
 .icon-btn-details {
   width: 1.5em;
   height: 1.5em;
