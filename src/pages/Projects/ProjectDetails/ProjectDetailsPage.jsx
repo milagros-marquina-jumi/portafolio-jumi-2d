@@ -20,6 +20,7 @@ export function ProjectDetailsPage() {
         link,
         app_store,
         github_link,
+        enlaces_activos,
     } = projectId;
 
     return (
@@ -52,16 +53,19 @@ export function ProjectDetailsPage() {
                                 <ProjectButtons
                                     link={github_link}
                                     css={'github'}
+                                    activo={enlaces_activos}
                                     text={'GitHub'}
                                 />
                                 <ProjectButtons
                                     link={link}
                                     css={'link'}
+                                    activo={enlaces_activos}
                                     text={'Sitio Web'}
                                 />
                                 <ProjectButtons
                                     link={app_store}
                                     css={'app-store'}
+                                    activo={enlaces_activos}
                                     text={'App Store'}
                                 />
                             </div>
