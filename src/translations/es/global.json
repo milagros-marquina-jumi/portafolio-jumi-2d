@@ -9,7 +9,8 @@
     "home-page": {
         "title": "Hola soy",
         "description": "Diseño y construyo plataformas enterprise de punta a punta: microfrontends con Angular y React, microservicios con Java y Node.js, arquitectura hexagonal y event-driven, e IA generativa aplicada con RAG y agentes.",
-        "btn-see-more": "Ver más"
+        "btn-see-more": "Ver más",
+        "version-3d": "Explora mi rincón en 3D"
     },
     "projects-page": {
         "title": "Proyectos",

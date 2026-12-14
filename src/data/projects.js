@@ -2,14 +2,14 @@ let projects = [
     {
         id: 'portafolio-web',
         name: 'Milagros Marquina',
-        description: 'Es mi sitio web donde podrás conocer un poco sobre mí y los proyectos que he realizado.',
-        technologies: ['ReactJS', 'HTML', 'CSSs', 'JavaScript', 'EmailJS'],
+        description: 'Versión 3D e interactiva de este portafolio: un rincón con escritorio estilo macOS.',
+        technologies: ['React', 'Three.js', 'Blender', 'GSAP'],
         img: `${import.meta.env.BASE_URL}assets/img/projects/milagrosmarquina-web.webp`,
         img_details: `${import.meta.env.BASE_URL}assets/img/projects/milagrosmarquina-web-detail.webp`,
         type: 'web',
         link: 'https://portafolio-jumi.vercel.app',
         app_store: '',
-        github_link: 'https://github.com/milagros-marquina-jumi/portafolio-jumi-2d',
+        github_link: '',
     },
     {
         id: 'restaurante-movil',

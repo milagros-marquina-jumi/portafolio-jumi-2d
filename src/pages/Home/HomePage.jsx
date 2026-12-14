@@ -3,6 +3,8 @@ import DevJumi from '/assets/img/milagrosmarquina.webp'
 import DevRocket from '/assets/img/rocket.webp'
 import { Link } from 'react-router-dom'
 import './home.css'
+
+const PORTAFOLIO_3D = 'https://portafolio-jumi.vercel.app'
 import { useTranslation } from 'react-i18next'
 
 function Home() {
@@ -45,6 +47,9 @@ function Home() {
 							</a>
 						</div>
 					</div>
+					<a className="link-version-3d noSelect" href={PORTAFOLIO_3D}>
+						{t('home-page.version-3d')}
+					</a>
 				</div>
 			</div>
 			<figure className="img-hero noSelect">

@@ -9,7 +9,8 @@
     "home-page": {
         "title": "Hi, I'm",
         "description": "I design and build enterprise platforms end to end: microfrontends with Angular and React, microservices with Java and Node.js, hexagonal and event-driven architecture, and applied generative AI with RAG and agents.",
-        "btn-see-more": "See more"
+        "btn-see-more": "See more",
+        "version-3d": "Explore my 3D room"
     },
     "projects-page": {
         "title": "Projects",
