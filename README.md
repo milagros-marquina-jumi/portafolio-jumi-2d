@@ -4,7 +4,9 @@
 Portafolio personal. Sitio estático en React que muestra proyectos, experiencia
 y un formulario de contacto, en español e inglés.
 
-**En vivo:** [milagros-marquina-jumi.github.io/portafolio-jumi](https://milagros-marquina-jumi.github.io/portafolio-jumi)
+**En vivo:** [milagros-marquina-jumi.github.io/portafolio-jumi-2d](https://milagros-marquina-jumi.github.io/portafolio-jumi-2d)
+
+Esta es la versión 2D del portafolio. La versión 3D vive en [portafolio-jumi](https://milagros-marquina-jumi.github.io/portafolio-jumi).
 
 ---
 
@@ -39,13 +41,13 @@ Todas las animaciones respetan `prefers-reduced-motion`.
 ## **Instalación**
 
 ```bash
-git clone https://github.com/milagros-marquina-jumi/portafolio-jumi.git
-cd portafolio-jumi
+git clone https://github.com/milagros-marquina-jumi/portafolio-jumi-2d.git
+cd portafolio-jumi-2d
 npm ci --ignore-scripts
 npm run dev
 ```
 
-El sitio queda en **http://localhost:5173/portafolio-jumi/**. La ruta base no es
+El sitio queda en **http://localhost:5173/portafolio-jumi-2d/**. La ruta base no es
 la raíz: viene de `base` en `vite.config.js`, que tiene que coincidir con el
 nombre del repositorio o todos los assets dan 404.
 
