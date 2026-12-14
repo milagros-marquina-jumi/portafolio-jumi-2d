@@ -6,7 +6,7 @@ y un formulario de contacto, en español e inglés.
 
 **En vivo:** [milagros-marquina-jumi.github.io/portafolio-jumi-2d](https://milagros-marquina-jumi.github.io/portafolio-jumi-2d)
 
-Esta es la versión 2D del portafolio. La versión 3D vive en [portafolio-jumi](https://milagros-marquina-jumi.github.io/portafolio-jumi).
+Esta es la versión 2D del portafolio. La versión 3D interactiva, con un rincón modelado en Blender y un escritorio estilo macOS, está en [portafolio-jumi.vercel.app](https://portafolio-jumi.vercel.app); su código es privado.
 
 ---
 

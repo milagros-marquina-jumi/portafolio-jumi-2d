@@ -7,9 +7,9 @@ let projects = [
         img: `${import.meta.env.BASE_URL}assets/img/projects/milagrosmarquina-web.webp`,
         img_details: `${import.meta.env.BASE_URL}assets/img/projects/milagrosmarquina-web-detail.webp`,
         type: 'web',
-        link: 'https://milagros-marquina-jumi.github.io/portafolio-jumi',
+        link: 'https://portafolio-jumi.vercel.app',
         app_store: '',
-        github_link: 'https://github.com/milagros-marquina-jumi/portafolio-jumi',
+        github_link: 'https://github.com/milagros-marquina-jumi/portafolio-jumi-2d',
     },
     {
         id: 'restaurante-movil',
