@@ -33,13 +33,13 @@ function AboutMePage() {
 								<li>• Java (8 - 21)</li>
 								<li>• TypeScript</li>
 								<li>• JavaScript</li>
+								<li>• SQL</li>
 								<li>• Node.js</li>
-								<li>• Kotlin</li>
 							</ul>
 							<ul>
 								<li>• Angular</li>
 								<li>• React</li>
-								<li>• Vue</li>
+								<li>• Next.js</li>
 								<li>• Microfrontends</li>
 								<li>• TailwindCSS</li>
 							</ul>
@@ -53,9 +53,9 @@ function AboutMePage() {
 							<ul>
 								<li>• PostgreSQL</li>
 								<li>• MongoDB</li>
-								<li>• AWS / Azure</li>
-								<li>• Docker / Kubernetes</li>
-								<li>• RAG / LLMs</li>
+								<li>• AWS / Azure / GCP</li>
+								<li>• Docker</li>
+								<li>• RAG / LLMs / Agentes IA</li>
 							</ul>
 						</div>
 						<div className="about-me-info__links noSelect">
