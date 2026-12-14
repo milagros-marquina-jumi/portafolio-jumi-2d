@@ -10,6 +10,26 @@ Esta es la versión 2D del portafolio. La versión 3D interactiva, con un rincó
 
 ---
 
+## **Capturas**
+
+| Inicio | Proyectos |
+|---|---|
+| ![Portada con Mila en el puf y el cohete](docs/capturas/inicio.webp) | ![Proyectos web y móvil](docs/capturas/proyectos.webp) |
+
+<img src="docs/capturas/movil-inicio.webp" alt="Portada en móvil con el menú hamburguesa" width="260">
+
+---
+
+## **Cómo se recorre**
+
+1. **Inicio:** presentación, enlaces a LinkedIn, GitHub y WhatsApp, y el botón «Ver más».
+2. **Sobre mí:** experiencia, estudios y habilidades.
+3. **Proyectos:** dos carpetas, web y móvil; cada proyecto tiene su detalle con tecnologías y enlaces.
+4. **Contacto:** formulario con reCAPTCHA que envía el mensaje con EmailJS.
+5. **Idioma y tema:** ES/EN y luna o sol, arriba a la derecha (en móvil, dentro del menú).
+
+---
+
 ## **Características**
 
 - **Dos idiomas** (español e inglés) con i18next, conmutables sin recargar.
