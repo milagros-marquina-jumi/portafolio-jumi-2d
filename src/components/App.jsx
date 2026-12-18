@@ -35,7 +35,7 @@ function App() {
 						type="button"
 						className="btn-tema noSelect cursor-pointer"
 						onClick={() => toggleTheme()}
-						aria-label={theme === "light" ? "Modo oscuro" : "Modo claro"}
+						aria-label={theme === "light" ? "Modo claro" : "Modo oscuro"}
 					>
 						<img src={lightMode} alt="" />
 					</button>
