@@ -8,7 +8,7 @@ const PORTAFOLIO_3D = 'https://portafolio-jumi.vercel.app'
 import { useTranslation } from 'react-i18next'
 
 function Home() {
-	const [t, i18n] = useTranslation("global");
+	const [t] = useTranslation("global");
 
 	return (
 		<main className="hero section-page">

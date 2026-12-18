@@ -1,6 +1,8 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';  // Asegúrate de importar desde 'react-dom/client'
 import './index.css';
+import './index-responsivo-grande.css';
+import './index-responsivo-pequeno.css';
 import App from './components/App';
 import GlobalStyle from './assets/styles/globalStyles';  // Ruta correcta
 import { I18nextProvider } from 'react-i18next';

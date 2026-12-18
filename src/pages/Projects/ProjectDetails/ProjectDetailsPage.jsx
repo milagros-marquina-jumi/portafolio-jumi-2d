@@ -6,7 +6,7 @@ import './project_details.css'
 import { useTranslation } from "react-i18next"
 
 export function ProjectDetailsPage() {
-    const [t, i18n] = useTranslation("global");
+    const [t] = useTranslation("global");
     const { projectName } = useParams();
 
     const projectId = useMemo(() => getProjecById(projectName), [projectName]);

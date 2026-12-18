@@ -1,4 +1,4 @@
-let projects = [
+const projects = [
     {
         id: 'portafolio-web',
         name: 'Milagros Marquina',

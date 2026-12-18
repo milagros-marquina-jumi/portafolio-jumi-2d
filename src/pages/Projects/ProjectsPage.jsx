@@ -9,7 +9,7 @@ import './projects.css'
 import { useTranslation } from 'react-i18next'
 
 function ProjectsPage() {
-    const [t, i18n] = useTranslation("global");
+    const [t] = useTranslation("global");
     const [loading, setLoading] = useState(false);
     const navigate = useNavigate();
     const totalWeb = getProjectsByType('web').length;

@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom'
 import Logo from '/assets/img/logo.png'
 
 export function Navbar() {
-	const [t, i18n] = useTranslation("global");
+	const [t] = useTranslation("global");
 
 	const [show, setShow] = useState(false);
 
