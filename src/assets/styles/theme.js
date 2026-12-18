@@ -37,6 +37,9 @@ export const GlobalTheme = createGlobalStyle`
     .btn-details{
         background-color: ${(props) => props.theme.buttonproject};
     }
+    .link-version-3d {
+        background-color: ${(props) => props.theme.body};
+    }
     .project-item:hover {
         background-color: ${(props) => props.theme.buttonprojectHover};
     }
