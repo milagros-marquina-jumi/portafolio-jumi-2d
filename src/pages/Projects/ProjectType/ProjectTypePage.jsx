@@ -7,7 +7,7 @@ import { useTranslation } from "react-i18next";
 
 export function ProjectTypePage() {
     const [t] = useTranslation("global");
-    const [searchParams, setSearchParams] = useSearchParams();
+    const [, setSearchParams] = useSearchParams();
     const [selectedType, setSelectedType] = useState("");
     const [filter, setFilter] = useState("");
     const projects = getAllProjects();
