@@ -74,12 +74,16 @@ feature/mila  ->  develop  ->  master  ->  GitHub Pages
 Cada push a `master` dispara `.github/workflows/deploy.yml`, que instala, pasa
 el lint, compila y publica `dist/` en
 `https://milagros-marquina-jumi.github.io/portafolio-jumi-2d/`. El entorno
-`github-pages` solo acepta publicaciones desde `master`. `public/404.html`
+`github-pages` acepta publicaciones desde `master` y también desde `main`, una
+rama que no existe y que sobra en su política. `public/404.html`
 reescribe las rutas profundas para que la SPA funcione en Pages.
 
-`master` está protegida por un ruleset: commits firmados, revisión obligatoria
-sobre los archivos de control y los checks en verde. Los pull requests hacia
-`master` solo se aceptan desde `develop` (`check-origen.sh`).
+`master` **no tiene ruleset ni protección de rama** (comprobado el 2026-12-18
+con la API de GitHub). Lo que hoy frena un cambio no deseado son los checks del
+pull request y `check-origen.sh`, que rechaza pull requests hacia `master` que
+no vengan de `develop`. El repositorio es público, así que GitHub permite
+crear el ruleset gratis: commits firmados, pull request obligatorio y checks en
+verde.
 
 ## Seguridad
 
