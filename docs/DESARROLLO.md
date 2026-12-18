@@ -80,12 +80,12 @@ defecto al activar Pages: el repositorio no tiene esa rama y la regla se puede
 quitar. `public/404.html`
 reescribe las rutas profundas para que la SPA funcione en Pages.
 
-`master` **no tiene ruleset ni protección de rama** (comprobado el 2026-12-18
-con la API de GitHub). Lo que hoy frena un cambio no deseado son los checks del
-pull request y `check-origen.sh`, que rechaza pull requests hacia `master` que
-no vengan de `develop`. El repositorio es público, así que GitHub permite
-crear el ruleset gratis: commits firmados, pull request obligatorio y checks en
-verde.
+`master` y `develop` están protegidas por el ruleset *Protección de master y
+develop*: no se pueden borrar ni reescribir con push forzado, todo cambio entra
+por pull request y tienen que pasar los checks `Compilar y revisar el codigo` y
+`Escanear configuraciones y assets`. Los pull requests hacia `master` solo se
+aceptan desde `develop` (`check-origen.sh`). La firma de los commits la exige el
+hook local, no el ruleset.
 
 ## Seguridad
 
