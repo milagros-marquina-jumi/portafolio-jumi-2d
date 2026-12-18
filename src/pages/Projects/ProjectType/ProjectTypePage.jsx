@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useEffectEvent } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { getAllProjects } from "../../../data/projects";
 import ProyectoItem from './../../../components/ProjectItem';
@@ -8,15 +8,24 @@ import { useTranslation } from "react-i18next";
 export function ProjectTypePage() {
     const [t] = useTranslation("global");
     const [, setSearchParams] = useSearchParams();
-    const [selectedType, setSelectedType] = useState("");
-    const [filter, setFilter] = useState("");
-    const projects = getAllProjects();
     const { projectType } = useParams();
+    const [selectedType, setSelectedType] = useState(projectType);
+    const [filter, setFilter] = useState("");
+    const [tipoDeRuta, setTipoDeRuta] = useState(projectType);
+    const projects = getAllProjects();
 
-    useEffect(() => {
+    if (tipoDeRuta !== projectType) {
+        setTipoDeRuta(projectType);
         setSelectedType(projectType);
         setFilter("");
-        setSearchParams({ filter: "", type: projectType });
+    }
+
+    const reiniciarUrl = useEffectEvent((tipo) => {
+        setSearchParams({ filter: "", type: tipo });
+    });
+
+    useEffect(() => {
+        reiniciarUrl(projectType);
     }, [projectType]);
 
     const filteredProjects = projects.filter((project) => {
