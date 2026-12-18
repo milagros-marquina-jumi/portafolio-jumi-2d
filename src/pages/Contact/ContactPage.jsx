@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react'
 import Swal from 'sweetalert2'
 import Hablemos from '/assets/img/jumi-hablemos.webp'
-import emailjs from 'emailjs-com'
+import emailjs from '@emailjs/browser'
 import './contact.css'
 import { useTranslation } from 'react-i18next'
 
