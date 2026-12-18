@@ -48,6 +48,7 @@ button {
   font-family: var(--font-family-reemkufi);
   font-weight: 800;
   font-size: 1.1em;
+  white-space: nowrap;
   text-decoration: none;
   outline: none;
   transition: background 0.2s, transform 0.2s;
