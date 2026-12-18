@@ -1,0 +1,225 @@
+@media screen and (max-width: 880px) {
+
+  /* ABOUT  */
+  .list-info-about-me {
+    grid-template-columns: 1fr 1fr !important;
+  }
+
+  .about-me-img img {
+    width: 50% !important;
+    min-width: 0 !important;
+    max-width: 260px;
+  }
+
+  /* PROJECT */
+  .projects {
+    width: 100% !important;
+  }
+
+  .projects-filter {
+    width: 100% !important;
+  }
+}
+
+@media screen and (max-width: 830px) {
+
+  /* GENERALES - HOME */
+  .dev-jumi-photo .foto-taza {
+    width: 60% !important;
+  }
+
+}
+
+@media screen and (max-width: 768px) {
+
+  /* ABOUT */
+  .about-me-info__links {
+    grid-template-columns: 1fr !important;
+  }
+
+  .img-details-project img {
+    width: 80% !important;
+  }
+}
+
+@media screen and (max-width: 680px) {
+
+  /* GENERALES - HOME */
+  .dev-jumi-photo .foto-taza {
+    width: 60% !important;
+  }
+
+  .btn-primary {
+    width: 100px !important;
+    font-size: 1em;
+  }
+
+  .mode-language img {
+    width: 1.8em;
+    margin-left: 6px;
+    margin-right: 6px;
+  }
+
+  .icon-social {
+    width: 1.5em !important;
+    height: 1.5em !important;
+  }
+
+  .social-media a {
+    margin: 1.5em !important;
+  }
+
+  /* ABOUT */
+  #box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    width: 100% !important;
+    height: 100%;
+    color: white;
+    font-size: 1em;
+    flex-wrap: wrap-reverse;
+    padding: 20px 0px !important;
+  }
+
+  .about-me-info {
+    width: 100% !important;
+  }
+
+  .about-me-info p,
+  .list-info-about-me li {
+    font-size: 0.85em !important;
+  }
+
+
+
+  .about-me-info h2 {
+    font-size: 1.3em !important;
+  }
+
+  .border-gradient:after {
+    display: none !important;
+  }
+
+  /* CONTACT */
+  .form-contact .form {
+    width: 100% !important;
+  }
+
+  .container-form {
+    width: 100% !important;
+  }
+
+  /* PROJECTS */
+  .card-project {
+    height: 150px !important;
+  }
+
+  .card-movil img,
+  .card-web img {
+    display: none !important;
+  }
+
+  .info-description {
+    margin-right: 0px !important;
+  }
+
+  /* TYPE */
+  .search {
+    width: 100% !important;
+  }
+}
+
+@media screen and (max-width: 480px) {
+
+  /* GENERALES - HOME */
+  .info-hero h1 {
+    font-size: 16px !important;
+  }
+
+  .mode-language {
+    display: none;
+  }
+
+  .mode-language img {
+    display: none;
+  }
+
+  ol.active {
+    padding: 3rem;
+    font-size: 18px;
+  }
+
+  ol li {
+    padding: 10px;
+    padding-top: 50px;
+  }
+
+  /* ABOUT  */
+  .list-info-about-me {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* CONTACT */
+  .social-media a {
+    margin: 0.8em !important;
+  }
+
+  .icon-social-contact {
+    width: 20px !important;
+    height: 20px !important;
+  }
+
+  /* PROYECT ITEM */
+  .project-item {
+    margin-top: -2em !important;
+  }
+
+  .container-item {
+    width: 80% !important;
+    margin: 0 auto !important;
+  }
+
+  .info-item {
+    height: 80% !important;
+    padding: 30px !important;
+    padding-bottom: 0;
+  }
+
+  .item-img-web {
+    width: 60% !important;
+    left: 40% !important;
+    top: 4.5em !important;
+  }
+
+  .item-img-movil {
+    width: 35% !important;
+    top: 0% !important;
+  }
+
+  .project-item {
+    margin-top: -1em !important;
+    margin-bottom: 0em !important;
+  }
+
+  .img-details-project img {
+    width: 100% !important;
+  }
+}
+
+@media screen and (max-width: 320px) {
+
+  /* GENERALES - HOME */
+  ol.active {
+    padding: 1rem;
+    font-size: 16px;
+  }
+
+  .project-item {
+    margin-top: 1em !important;
+    margin-bottom: 0em !important;
+    margin-left: -3em;
+  }
+
+}
