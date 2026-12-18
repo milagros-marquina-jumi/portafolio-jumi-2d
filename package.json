@@ -12,7 +12,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "emailjs-com": "^3.2.0",
+    "@emailjs/browser": "^5.0.3",
     "gsap": "^3.15.0",
     "i18next": "^26.4.2",
     "react": "^19.3.1",

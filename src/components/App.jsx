@@ -18,10 +18,10 @@ const StyledApp = styled.div``;
 
 function App() {
 	const [theme, setTheme] = useState("light");
-	const [t, i18n] = useTranslation("global");
+	const [, i18n] = useTranslation("global");
 
 	const toggleTheme = () => {
-		theme === "light" ? setTheme("dark") : setTheme("light");
+		setTheme(theme === "light" ? "dark" : "light");
 	}
 	const idioma = i18n.resolvedLanguage || i18n.language;
 

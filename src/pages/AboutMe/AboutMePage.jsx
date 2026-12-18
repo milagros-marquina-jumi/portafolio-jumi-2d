@@ -5,7 +5,7 @@ import { useTranslation } from 'react-i18next'
 import './about_me.css'
 
 function AboutMePage() {
-	const [t, i18n] = useTranslation("global");
+	const [t] = useTranslation("global");
 
 	return (
 		<main className="section-page">
