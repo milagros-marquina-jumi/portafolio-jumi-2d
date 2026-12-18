@@ -74,8 +74,10 @@ feature/mila  ->  develop  ->  master  ->  GitHub Pages
 Cada push a `master` dispara `.github/workflows/deploy.yml`, que instala, pasa
 el lint, compila y publica `dist/` en
 `https://milagros-marquina-jumi.github.io/portafolio-jumi-2d/`. El entorno
-`github-pages` acepta publicaciones desde `master` y también desde `main`, una
-rama que no existe y que sobra en su política. `public/404.html`
+`github-pages` publica desde `master`. En su configuración (Settings,
+Environments) aparece además una regla para `main`, que GitHub añade por
+defecto al activar Pages: el repositorio no tiene esa rama y la regla se puede
+quitar. `public/404.html`
 reescribe las rutas profundas para que la SPA funcione en Pages.
 
 `master` **no tiene ruleset ni protección de rama** (comprobado el 2026-12-18
